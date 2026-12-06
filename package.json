@@ -1,0 +1,9 @@
+{
+  "name": "omniroute-chat",
+  "version": "0.1.0",
+  "description": "A Gen AI chat assistant that routes all LLM calls through the OmniRoute gateway",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" }
+}
